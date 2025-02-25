@@ -1,5 +1,5 @@
 ## Objective timer based insights
-#### GameData: "gameTime" property
+#### **GameData: "gameTime" property**
 * Need real time gameTime for figuring out objective timer for FIRST TIME objective spawns
     * Example - Dragon spawns @ 5 minutes EVERY game
 #### Events: "EventName" & "EventTime" properties
