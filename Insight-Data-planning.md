@@ -34,9 +34,6 @@
         * "EventID": 0,
         * "EventName": "GameStart",
         * "EventTime": 0.00000000000000000
-        },
-        {
         * "EventID": 0,
         * "EventName": "MinionsSpawning",
         * "EventTime": 0.00000000000000000
-        },
