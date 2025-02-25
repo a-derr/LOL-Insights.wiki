@@ -1,0 +1,1 @@
+![](https://github.com/a-derr/LOL-Insights/blob/test/kafka-ingestion/Assets/LOL-Insights_overview.png)
