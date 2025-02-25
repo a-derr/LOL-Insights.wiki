@@ -37,7 +37,7 @@
         * "EventID": 0,
         * "EventName": "MinionsSpawning",
         * "EventTime": 0.00000000000000000
-## Game - Relevant game events decided by RIOT
+## GameData - Game instance data
 * "gameData": {}
     * "gameMode": "CLASSIC",
     * "gameTime": 0.000000000,
