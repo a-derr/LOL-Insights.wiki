@@ -9,9 +9,9 @@ Atakahn spawn @ 20 min
 Baron spawns @ 25 min
 # ALL Recommendations - Jungler
 * Go for drag @ 5 min
-** Reminder 1 min before spawn
+*>  Reminder 1 min before spawn
 * Next drag after kill time  + 5 min
-** Go for Grubs @ 6 min
+* Go for Grubs @ 6 min
 * Reminder 1 min before spawn
 * Next grubs after first is killed + 5 min
 * If not taken by 13:45, they despawn
