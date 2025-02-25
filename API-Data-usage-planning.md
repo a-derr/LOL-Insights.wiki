@@ -10,4 +10,16 @@
     * gameTime needs to be tracked in real time
     * TimeToNextDragon can be calculated once per DragonKill Event
 ## Objective contesting insights
-#### GameD
+#### GameData: "gameTime"
+* Needs to be tracked for next obj spawn
+#### Events: "EventTime" & "EventName"
+* Can be pulled once to calculate next obj spawn time
+#### AllPlayers: "scores" & "items[]"
+* Early Game (< 14 minutes)
+    * Calculate a "StrengthScore" based on score ratio (K/D/A - Kills/Deaths/Assists) and gold spent on items[] for enemy Jungler
+    * If you're "StrengthScore" is better than enemy jungler recommend contesting objective
+    * If "StrengthScore" is weaker than enemy Jungler recommend pinging team and ward objective area
+* Late Game (> 14 minutes)
+    * Calculate "StrengthScore" based on team score ratio
+    * Check if teammates are alive
+    * Check if enemy players are alive
