@@ -1,16 +1,14 @@
 # API Data types
 ## ActivePlayer - The users stats for their champion, their gold, level, runes, and name
-* "activePlayer": {
+* "activePlayer": 
     * "abilities": {},
     * "championStats": {},
     * "currentGold": 0.00000000000000,
     * "fullRunes": {},
     * "level": 1,
     * "summonerName": "Default Name"
-
-  }
 ## AllPlayers - The stats of all player champions in the game
-* {
+* "allPlayers"
     * "championName": "Annie",
     * "isBot": false,
     * "isDead": false,
@@ -30,4 +28,3 @@
     * "summonerName": "Riot Tuxedo",
     * "summonerSpells": {},
     * "team": "ORDER"
-  }
