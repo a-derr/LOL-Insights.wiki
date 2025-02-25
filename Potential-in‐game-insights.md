@@ -9,7 +9,7 @@
 * Baron spawns @ 25 min
 # ALL Recommendations - Jungler
 * Go for drag @ 5 min
-*> Reminder 1 min before spawn
+    * Reminder 1 min before spawn
 * Next drag after kill time  + 5 min
 * Go for Grubs @ 6 min
 * Reminder 1 min before spawn
