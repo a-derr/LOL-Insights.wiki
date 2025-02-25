@@ -10,20 +10,20 @@
 # ALL Recommendations - Jungler
 * Go for drag @ 5 min
     * Reminder 1 min before spawn
-* Next drag after kill time  + 5 min
+    * Next drag after kill time  + 5 min
 * Go for Grubs @ 6 min
-* Reminder 1 min before spawn
-* Next grubs after first is killed + 5 min
-* If not taken by 13:45, they despawn
+    * Reminder 1 min before spawn
+    * Next grubs after first is killed + 5 min
+    * If not taken by 13:45, they despawn
 * Go for Rift herald @ 16 min
-* Reminder 1 min before spawn
-* Baron replaces @ 24:45
+    * Reminder 1 min before spawn
+    * Baron replaces @ 24:45
 * Go for Atakahn @ 20 min
-* Reminder 1 min before spawn
+    * Reminder 1 min before spawn
 * Go for Baron @  25 min
-* Reminder 1 min before spawn
+    * Reminder 1 min before spawn
 * Go for Elder @ Soul dragon kill time + 6 min
-* Reminder 1 min before spawn
+    * Reminder 1 min before spawn
 * For Contesting objectives
 * Any objective  - Objective Up variable
 * All players up
