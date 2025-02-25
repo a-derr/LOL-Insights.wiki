@@ -1,15 +1,15 @@
 # Flink Processing examples
 ## Objective Timers
-Dragon spawns @ 5 min - game data (time)
-Next dragon spawns every 5 min - event (drag death), game-data (time)
-Void grubs spawn @ 6 min - game data (time)
-Next void grubs spawn 5 min after the first camp is killed - event (grub death), game data (time)
-Rift Harold spawns @ 16 min
-Atakahn spawn @ 20 min
-Baron spawns @ 25 min
+* Dragon spawns @ 5 min - game data (time)
+* Next dragon spawns every 5 min - event (drag death), game-data (time)
+* Void grubs spawn @ 6 min - game data (time)
+* Next void grubs spawn 5 min after the first camp is killed - event (grub death), game data (time)
+* Rift Harold spawns @ 16 min
+* Atakahn spawn @ 20 min
+* Baron spawns @ 25 min
 # ALL Recommendations - Jungler
 * Go for drag @ 5 min
-*>  Reminder 1 min before spawn
+*     Reminder 1 min before spawn
 * Next drag after kill time  + 5 min
 * Go for Grubs @ 6 min
 * Reminder 1 min before spawn
