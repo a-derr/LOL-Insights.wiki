@@ -1,5 +1,5 @@
 # API Data types
-## ActivePlayer - The users stats returned as  JSON
+## ActivePlayer - The users stats for their champion, their gold, level, runes, and name
 * "activePlayer": {
     * "abilities": {},
     * "championStats": {},
@@ -8,4 +8,26 @@
     * "level": 1,
     * "summonerName": "Default Name"
 
+  }
+## AllPlayers - The stats of all player champions in the game
+* {
+    * "championName": "Annie",
+    * "isBot": false,
+    * "isDead": false,
+    * "items": [],
+    * "level": 1,
+    * "position": "",
+    * "rawChampionName": "game_character_displayname_Annie",
+    * "respawnTimer": 0.0,
+    * "runes": {},
+    * "scores": {},
+      * "assists": 0,
+      * "creepScore": 0,
+      * "deaths": 0,
+      * "kills": 0,
+      * "wardScore": 0.0
+    * "skinID": 0,
+    * "summonerName": "Riot Tuxedo",
+    * "summonerSpells": {},
+    * "team": "ORDER"
   }
