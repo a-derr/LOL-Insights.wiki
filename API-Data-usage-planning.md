@@ -21,5 +21,7 @@
     * If "StrengthScore" is weaker than enemy Jungler recommend pinging team and ward objective area
 * Late Game (> 14 minutes)
     * Calculate "StrengthScore" based on team score ratio
-    * Check if teammates are alive
-    * Check if enemy players are alive
+        * Need real time scores from both user's and enemy team
+    * Check if teammates are alive & Check if enemy players are alive
+        * Need real time "isDead" property of all teammates and enemies
+    * Recommend contesting the objective or giving the objective based on Strength score and alive players on users team and enemy team
