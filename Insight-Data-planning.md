@@ -30,10 +30,17 @@
     * "team": "ORDER"
 ## Events - Relevant game events decided by RIOT
 * "events":
-    * "Events"{
+    * "Events"{)
         * "EventID": 0,
         * "EventName": "GameStart",
         * "EventTime": 0.00000000000000000
         * "EventID": 0,
         * "EventName": "MinionsSpawning",
         * "EventTime": 0.00000000000000000
+## Game - Relevant game events decided by RIOT
+* "gameData": {}
+    * "gameMode": "CLASSIC",
+    * "gameTime": 0.000000000,
+    * "mapName": "Map11",
+    * "mapNumber": 11,
+    * "mapTerrain": "Default"
