@@ -17,6 +17,7 @@
 #### AllPlayers: "scores" & "items[]"
 * Early Game (< 14 minutes)
     * Calculate a "StrengthScore" based on score ratio (K/D/A - Kills/Deaths/Assists) and gold spent on items[] for enemy Jungler
+        * Need real time scores from both user and enemy jungler
     * If you're "StrengthScore" is better than enemy jungler recommend contesting objective
     * If "StrengthScore" is weaker than enemy Jungler recommend pinging team and ward objective area
 * Late Game (> 14 minutes)
@@ -25,3 +26,11 @@
     * Check if teammates are alive & Check if enemy players are alive
         * Need real time "isDead" property of all teammates and enemies
     * Recommend contesting the objective or giving the objective based on Strength score and alive players on users team and enemy team
+* Enemy team Dead
+    * If an objective is up and user's team has more alive players than enemy team recommend doing the objective
+* Bot Side dies
+    * If your bot side dies while an objective is up recommend invading the enemy jungles top side camp
+    * Needs to verify ChampionKill event is bot side players, need to confirm Dragon is up
+* Top Side dies
+    * If your bot side dies while an objective is up recommend invading the enemy jungles top side camp
+    * Needs to verify ChampionKill event is top side players, need to confirm Grubs, or Herald are up
