@@ -7,4 +7,5 @@
     * "fullRunes": {},
     * "level": 1,
     * "summonerName": "Default Name"
+
   }
