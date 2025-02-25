@@ -25,11 +25,11 @@
 * Go for Elder @ Soul dragon kill time + 6 min
     * Reminder 1 min before spawn
 * For Contesting objectives
-* Any objective  - Objective Up variable
-* All players up
-* Look at obj timer - game data(curr time) / events (when last drag death was)
-* Compare player stats vs enemy jungler stats decide who is stronger (activeplayer / allplayers)
-* Items, gold, level, K/D/A
+    * Any objective  - Objective Up variable
+        * All players up
+            * Look at obj timer - game data(curr time) / events (when last drag death was)
+            * Compare player stats vs enemy jungler stats decide who is stronger (activeplayer / allplayers)
+                * Items, gold, level, K/D/A
 * Decide if you can fight it (arrive first) or ping your team for help if they’re stronger
 * If your bot / mid is strong but you are weak recommend ganking them so they can help with obj
 * If they are weak go for a steal
