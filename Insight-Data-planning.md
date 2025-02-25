@@ -28,3 +28,15 @@
     * "summonerName": "Riot Tuxedo",
     * "summonerSpells": {},
     * "team": "ORDER"
+## Events - Relevant game events decided by RIOT
+* "events":
+    * "Events"{
+        * "EventID": 0,
+        * "EventName": "GameStart",
+        * "EventTime": 0.00000000000000000
+        },
+        {
+        * "EventID": 0,
+        * "EventName": "MinionsSpawning",
+        * "EventTime": 0.00000000000000000
+        },
